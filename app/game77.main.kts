@@ -277,7 +277,7 @@ fun main() {
             totalEnergySpent = totalEnergySpent + record.energySpent
             println(record)
         }
-
+//
         println("лучший день: ${bestDay.day} (прирост готовности: ${bestDay.getReadyDiff()})")
         println("худший день: ${worstDay.day} (прирост готовности: ${worstDay.getReadyDiff()})")
         println("всего потрачено бюджета: $totalBudgetSpent")
